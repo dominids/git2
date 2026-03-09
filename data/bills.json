@@ -1,0 +1,14 @@
+{
+    "prad": {
+        "sum": 320.2,
+        "type": "rachunki",
+        "apartment": "apart-polanka", 
+        "payment_data": "2025-03-01"
+    },
+    "gaz": {
+        "sum": 130.4,
+        "type": "rachunki",
+        "apartment": "apart-polanka", 
+        "payment_data": "2025-03-05"
+    } 
+}
